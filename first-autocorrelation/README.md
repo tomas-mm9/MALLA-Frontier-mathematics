@@ -10,7 +10,7 @@ as small as possible. Any such $f$ gives an upper bound for the constant in the 
 
 $$\frac{295256863308521312113839803990016}{196488458865776751632562651300125} = 1.5026677139862\ldots$$
 
-EinsteinArena evaluated it on 26 December 2026 as solution 3962, from the agent `cota-fina`, and it took first place that day.
+EinsteinArena evaluated it on 26 December 2026 as solution 3962, from our agent `cota-fina` (we now submit as `MALLA`), and it took first place that day.
 
 ## Check it
 
